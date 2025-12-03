@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cyber-black: #000000;
+  --color-cyber-green: #00FF88;
+  --color-cyber-pink: #FF00FF;
+
+  --font-orbitron: 'Orbitron', sans-serif;
+}
+
+:root {
+  --background: #000000;
+  --foreground: #00FF88;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(0, 255, 136, 0.2);
+}
+
+.neon-border {
+  box-shadow: 0 0 10px #00FF88, 0 0 20px #00FF88;
+}
+
+.glitch-hover:hover {
+  text-shadow: 2px 2px #FF00FF, -2px -2px #00FF88;
+  transform: translate(-1px, -1px);
+}
